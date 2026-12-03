@@ -1,0 +1,17 @@
+# RemoteBeast
+
+> RemoteBeast is a free Android app that turns your phone into a remote control for Google TV and Android TV. It talks to the TV directly over your home Wi-Fi. Made by Dhamo Labs. Not made or endorsed by Google.
+
+Key facts:
+- Platform: Android phones; works with TVs and streaming boxes running Google TV or Android TV.
+- Connection: home Wi-Fi only (phone and TV on the same network). No cloud relay.
+- Free plan; optional Pro, Family and AI Premium plans via Google Play. Yearly plans include a 7-day free trial.
+- Privacy: nothing is sent until the user accepts. Voice is not recorded. No account needed.
+
+## Pages
+- [RemoteBeast home](https://dhamo.in/remotebeast/): features, plans and FAQ
+- [Privacy policy](https://dhamo.in/remotebeast/privacy.html)
+- [Terms of service](https://dhamo.in/remotebeast/terms.html)
+
+## Install
+- [Google Play](https://play.google.com/store/apps/details?id=in.dhamo.remotebeast)

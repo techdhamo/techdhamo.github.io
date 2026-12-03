@@ -6,7 +6,7 @@
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>SonicBeast Volume Booster &amp; EQ for Android</title>
   <meta name="description" content="SonicBeast raises and shapes the volume of the audio playing on your Android phone, with a 5-band equalizer, sound modes and a boost level you control." />
-  <meta name="author" content="Dhamodaran Narayana Perumal" />
+  <meta name="author" content="Dhamo Labs" />
   <meta name="theme-color" content="#0f172a" />
   <meta name="color-scheme" content="dark" />
   <meta property="og:title" content="SonicBeast Volume Booster &amp; EQ for Android" />
@@ -17,6 +17,11 @@
   <meta property="og:image" content="https://dhamo.in/sonicbeast/assets/icon-256.png" />
   <meta property="og:image:alt" content="SonicBeast app icon: a speaker with sound waves on a purple circle" />
   <link rel="canonical" href="https://dhamo.in/sonicbeast/" />
+  <meta name="robots" content="index,follow,max-image-preview:large" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="SonicBeast Volume Booster &amp; EQ for Android" />
+  <meta name="twitter:description" content="SonicBeast raises and shapes the volume of the audio playing on your Android phone, with a 5-band equalizer, sound modes and a boost level you control." />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareApplication", "name": "SonicBeast Volume Booster & EQ", "alternateName": ["SonicBeast", "Android volume booster", "Android equalizer"], "description": "SonicBeast raises and shapes the volume of the audio playing on your Android phone, with a 5-band equalizer, sound modes and a boost level you control.", "applicationCategory": "MultimediaApplication", "operatingSystem": "Android", "url": "https://dhamo.in/sonicbeast/", "installUrl": "https://play.google.com/store/apps/details?id=in.dhamo.sonicbeast", "image": "https://dhamo.in/sonicbeast/assets/icon-256.png", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "INR", "availability": "https://schema.org/InStock", "description": "Free to start; Pro is an optional paid plan"}, "author": {"@type": "Organization", "name": "Dhamo Labs", "url": "https://dhamo.in/"}, "publisher": {"@type": "Organization", "name": "Dhamo Labs", "url": "https://dhamo.in/"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does it work during calls?", "acceptedAnswer": {"@type": "Answer", "text": "No. SonicBeast works on the sound of other apps, such as music players, podcasts and video apps. It does not boost call audio."}}, {"@type": "Question", "name": "Does it record anything?", "acceptedAnswer": {"@type": "Answer", "text": "No. SonicBeast does not use the microphone and does not record, store or upload the audio you play."}}, {"@type": "Question", "name": "Does it keep running in the background?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. A foreground service keeps the effects active while you use other apps. With Pro, it keeps running after you swipe the app away and, where Android allows, restores your saved level after a reboot or when you next open the app."}}, {"@type": "Question", "name": "Why is there a notification?", "acceptedAnswer": {"@type": "Answer", "text": "Android requires an ongoing notification while a foreground service is running. SonicBeast uses it to show that the volume engine is active and to give you volume controls."}}, {"@type": "Question", "name": "How do I cancel Pro?", "acceptedAnswer": {"@type": "Answer", "text": "Open Google Play and go to Payments and subscriptions to manage or cancel. A subscription renews automatically unless you cancel at least 24 hours before the end of the current period. Refunds follow Google Play's refund policy."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SonicBeast", "item": "https://dhamo.in/sonicbeast/"}]}]}</script>
 
   <link rel="apple-touch-icon" sizes="180x180" href="/favicon/apple-touch-icon.png" />
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon/favicon-32x32.png" />
@@ -504,7 +509,7 @@ const LIVE = true;
     <h2 id="h-shots" class="mt-3 text-3xl font-bold text-white mb-12">A look at SonicBeast</h2>
     <div class="shots" tabindex="0" role="group" aria-label="App screenshots, scroll sideways to see more">
       <figure>
-        <div class="phone"><img src="assets/shot-boost.jpg" width="540" height="805" loading="lazy" alt="The Boost screen with a power button, a boost level slider showing Max +4 dB and a hearing caution"></div>
+        <div class="phone"><img src="assets/shot-boost.jpg" width="540" height="805" loading="lazy" alt="The Boost screen with a power button, a boost level slider and a hearing caution"></div>
         <figcaption class="mono">Boost level</figcaption>
       </figure>
       <figure>
@@ -540,7 +545,7 @@ const LIVE = true;
           <tr><th scope="col">Feature</th><th scope="col">Free</th><th scope="col" class="pro">Pro</th></tr>
         </thead>
         <tbody>
-          <tr><th scope="row">Boost limit</th><td>Up to +4 dB</td><td>Up to +6 dB, and up to +10 dB on the phone speaker</td></tr>
+          <tr><th scope="row">Boost limit</th><td>Up to +6 dB</td><td>Up to +15 dB on every output, with a warning above +12 dB</td></tr>
           <tr><th scope="row">Sound modes</th><td>2 of 6: Direct Boost and Voice Clarity</td><td>All six</td></tr>
           <tr><th scope="row">Equalizer presets</th><td>Some, including Flat, Bass Lift and Treble Boost</td><td>All presets</td></tr>
           <tr><th scope="row">Noise reduction</th><td class="no">Not included</td><td>Beta, off by default; reduces hiss in quiet moments</td></tr>
@@ -569,8 +574,8 @@ const LIVE = true;
     </div>
     <ul class="grid md:grid-cols-2 gap-6">
       <li class="tech-card hoverable p-6">
-        <h3 class="text-lg font-bold text-slate-100">A 12 dB ceiling</h3>
-        <p class="text-sm text-slate-400 mt-3 leading-relaxed">The boost never goes above a fixed 12 dB ceiling, and each plan has its own lower limit. A limiter guards against harsh clipping.</p>
+        <h3 class="text-lg font-bold text-slate-100">A 15 dB ceiling</h3>
+        <p class="text-sm text-slate-400 mt-3 leading-relaxed">The boost never goes above a fixed 15 dB ceiling, which only Pro can reach (after a warning above 12 dB); Free is limited to 6 dB. A limiter guards against harsh clipping.</p>
       </li>
       <li class="tech-card hoverable p-6">
         <h3 class="text-lg font-bold text-slate-100">Nothing is sent until you accept</h3>
@@ -646,7 +651,7 @@ const LIVE = true;
           aria-label="Dhamo Labs, email support"><img src="assets/dhamo-labs-logo.svg" width="48" height="48" alt=""
             class="w-12 h-12 rounded-lg bg-white p-0.5" />Dhamo Labs</a>
         <p class="mt-3 mono text-xs">Support: <a href="mailto:support@dhamo.in">support@dhamo.in</a></p>
-        <p class="mt-2 mono text-xs">© <span id="yr">2026</span> Dhamodaran Narayana Perumal</p>
+        <p class="mt-2 mono text-xs">© <span id="yr">2026</span> Dhamo Labs</p>
       </div>
       <nav aria-label="Footer" class="flex flex-wrap gap-x-6 gap-y-2 mono text-xs">
         <a class="nav-link transition-colors" href="privacy.html">Privacy</a>

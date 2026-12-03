@@ -1,0 +1,11 @@
+# SonicBeast Volume Booster & EQ
+
+> SonicBeast raises and shapes the volume of the audio playing on your Android phone, with a 5-band equalizer, sound modes and a boost level you control. Made by Dhamo Labs. Not made or endorsed by Google.
+
+## Pages
+- [SonicBeast home](https://dhamo.in/sonicbeast/): features, plans and FAQ
+- [Privacy policy](https://dhamo.in/sonicbeast/privacy.html)
+- [Terms of service](https://dhamo.in/sonicbeast/terms.html)
+
+## Install
+- [Google Play](https://play.google.com/store/apps/details?id=in.dhamo.sonicbeast)
