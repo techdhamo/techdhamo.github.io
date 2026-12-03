@@ -449,7 +449,7 @@
   <main id="main" class="flex-grow">
 <script>
 /* Set LIVE to true once the Google Play listing is public. */
-const LIVE = true;
+const LIVE = false;
 </script>
 
 <section id="top" class="pt-36 pb-24 border-b border-slate-800 relative overflow-hidden" aria-labelledby="h-hero">
@@ -457,7 +457,7 @@ const LIVE = true;
   <div class="max-w-6xl mx-auto px-6 text-center">
     <img class="mx-auto mb-6 w-32 h-32 rounded-[28px] shadow-lg shadow-cyan-950/60" src="assets/icon-256.png" width="128" height="128" alt="RemoteBeast app icon: a remote with signal waves on a purple circle">
     <h1 id="h-hero" class="text-4xl sm:text-6xl font-bold tracking-tight text-white leading-[1.15]">RemoteBeast</h1>
-    <p class="mt-6 max-w-2xl mx-auto text-slate-400 text-lg leading-relaxed">A remote for Google TV and Android TV on your phone. It talks to your TV directly over your home Wi-Fi, with a D-pad, touchpad, keyboard and volume that moves exactly as far as you press.</p>
+    <p class="mt-6 max-w-2xl mx-auto text-slate-400 text-lg leading-relaxed">A remote for Google TV and Android TV on your phone. Remote commands go to your TV directly over your home Wi-Fi: D-pad, touchpad, keyboard, voice typing, volume that moves exactly as far as you press, and Tara, a helper you can talk to. For people aged 18 and over.</p>
     <div class="mt-10 flex flex-wrap justify-center gap-4 mono text-sm">
       <a class="px-6 py-3 tech-btn-filled inline-flex items-center gap-2" id="play-btn" href="#" aria-disabled="true" role="link" tabindex="-1">Coming soon to Google Play</a>
       <a class="px-6 py-3 tech-btn-outlined inline-flex items-center gap-2" href="#features"><i data-lucide="arrow-down" class="w-4 h-4 text-cyan-400" aria-hidden="true"></i>See what it does</a>
@@ -471,11 +471,11 @@ const LIVE = true;
     <div class="text-sm font-bold text-cyan-500 mono tracking-wider uppercase">What it does</div>
     <h2 id="h-features" class="mt-3 text-3xl font-bold text-white">Your TV remote, on your phone</h2>
     <p class="mt-4 max-w-2xl text-slate-400 text-lg leading-relaxed">Pair once with the code on your TV screen, then control it from the couch.</p>
-    <div class="mt-12 grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+    <div class="mt-12 grid md:grid-cols-2 lg:grid-cols-3 gap-6">
       <article class="tech-card hoverable p-6">
         <div class="w-10 h-10 rounded bg-cyan-900/40 text-cyan-400 flex items-center justify-center mb-5 border border-cyan-800/50"><i data-lucide="gamepad-2" class="w-5 h-5" aria-hidden="true"></i></div>
         <h3 class="text-lg font-bold text-slate-100">D-pad and touchpad</h3>
-        <p class="text-sm text-slate-400 mt-3 leading-relaxed">Move through menus with the D-pad or swipe on the touchpad. Home, Back, media keys and power are one tap away.</p>
+        <p class="text-sm text-slate-400 mt-3 leading-relaxed">Move through menus with the D-pad, the touchpad or gyro pointing. Home, Back, media keys and power are one tap away.</p>
       </article>
       <article class="tech-card hoverable p-6">
         <div class="w-10 h-10 rounded bg-indigo-900/40 text-indigo-400 flex items-center justify-center mb-5 border border-indigo-800/50"><i data-lucide="volume-2" class="w-5 h-5" aria-hidden="true"></i></div>
@@ -484,13 +484,38 @@ const LIVE = true;
       </article>
       <article class="tech-card hoverable p-6">
         <div class="w-10 h-10 rounded bg-purple-900/40 text-purple-400 flex items-center justify-center mb-5 border border-purple-800/50"><i data-lucide="keyboard" class="w-5 h-5" aria-hidden="true"></i></div>
-        <h3 class="text-lg font-bold text-slate-100">Keyboard</h3>
-        <p class="text-sm text-slate-400 mt-3 leading-relaxed">Type searches and passwords on your phone's keyboard instead of picking letters one by one on the TV.</p>
+        <h3 class="text-lg font-bold text-slate-100">Keyboard and voice typing</h3>
+        <p class="text-sm text-slate-400 mt-3 leading-relaxed">Type searches and passwords with your phone keyboard, or speak them. Free includes 10 typing uses a day, voice included.</p>
       </article>
       <article class="tech-card hoverable p-6">
-        <div class="w-10 h-10 rounded bg-emerald-900/40 text-emerald-400 flex items-center justify-center mb-5 border border-emerald-800/50"><i data-lucide="mic" class="w-5 h-5" aria-hidden="true"></i></div>
-        <h3 class="text-lg font-bold text-slate-100">Voice search <span class="tech-chip text-[11px] px-2 py-1 mono align-middle">Pro</span></h3>
-        <p class="text-sm text-slate-400 mt-3 leading-relaxed">Hold the voice button and speak. Your voice goes straight to your TV's own voice search.</p>
+        <div class="w-10 h-10 rounded bg-emerald-900/40 text-emerald-400 flex items-center justify-center mb-5 border border-emerald-800/50"><i data-lucide="power" class="w-5 h-5" aria-hidden="true"></i></div>
+        <h3 class="text-lg font-bold text-slate-100">Wake TV</h3>
+        <p class="text-sm text-slate-400 mt-3 leading-relaxed">Switches on TVs that keep their network on in standby. Some TVs cannot be woken this way and need their own remote.</p>
+      </article>
+      <article class="tech-card hoverable p-6">
+        <div class="w-10 h-10 rounded bg-cyan-900/40 text-cyan-400 flex items-center justify-center mb-5 border border-cyan-800/50"><i data-lucide="sparkles" class="w-5 h-5" aria-hidden="true"></i></div>
+        <h3 class="text-lg font-bold text-slate-100">Tara, your remote helper</h3>
+        <p class="text-sm text-slate-400 mt-3 leading-relaxed">Say or type what you want, such as &ldquo;volume up&rdquo; or &ldquo;open YouTube&rdquo;. Simple requests are understood on your phone, with no limit on Free. Tara understands English, Hindi and Hindi written in English letters.</p>
+      </article>
+      <article class="tech-card hoverable p-6">
+        <div class="w-10 h-10 rounded bg-indigo-900/40 text-indigo-400 flex items-center justify-center mb-5 border border-indigo-800/50"><i data-lucide="radio" class="w-5 h-5" aria-hidden="true"></i></div>
+        <h3 class="text-lg font-bold text-slate-100">Live voice</h3>
+        <p class="text-sm text-slate-400 mt-3 leading-relaxed">Keep talking to Tara hands-free, also while you use other apps, until you tap Stop. Android shows a notification while Live is listening, and there is an optional bubble. Free includes 3 Live sessions a day.</p>
+      </article>
+      <article class="tech-card hoverable p-6">
+        <div class="w-10 h-10 rounded bg-purple-900/40 text-purple-400 flex items-center justify-center mb-5 border border-purple-800/50"><i data-lucide="flag" class="w-5 h-5" aria-hidden="true"></i></div>
+        <h3 class="text-lg font-bold text-slate-100">Report this answer</h3>
+        <p class="text-sm text-slate-400 mt-3 leading-relaxed">Answers can be wrong, so check what happened on the TV. Every Tara answer has a Report this answer button.</p>
+      </article>
+      <article class="tech-card hoverable p-6">
+        <div class="w-10 h-10 rounded bg-emerald-900/40 text-emerald-400 flex items-center justify-center mb-5 border border-emerald-800/50"><i data-lucide="baby" class="w-5 h-5" aria-hidden="true"></i></div>
+        <h3 class="text-lg font-bold text-slate-100">Kids link</h3>
+        <p class="text-sm text-slate-400 mt-3 leading-relaxed">A link to the separate RemoteBeast Kids app, over your home Wi-Fi only. RemoteBeast Kids has its own listing and privacy policy, and is coming soon.</p>
+      </article>
+      <article class="tech-card hoverable p-6">
+        <div class="w-10 h-10 rounded bg-cyan-900/40 text-cyan-400 flex items-center justify-center mb-5 border border-cyan-800/50"><i data-lucide="layout-grid" class="w-5 h-5" aria-hidden="true"></i></div>
+        <h3 class="text-lg font-bold text-slate-100">Extras</h3>
+        <p class="text-sm text-slate-400 mt-3 leading-relaxed">Favourite apps, a game layout, a home screen widget, a Quick Settings tile, app shortcuts, several TVs and family profiles with a safe-volume limit.</p>
       </article>
     </div>
   </div>
@@ -500,25 +525,32 @@ const LIVE = true;
 
 <section id="plans" class="py-24 bg-[#0b1120]/50" aria-labelledby="h-plans">
   <div class="max-w-6xl mx-auto px-6">
-    <div class="text-sm font-bold text-cyan-500 mono tracking-wider uppercase">Free and Pro</div>
+    <div class="text-sm font-bold text-cyan-500 mono tracking-wider uppercase">Free, Pro, Family and AI Premium</div>
     <h2 id="h-plans" class="mt-3 text-3xl font-bold text-white mb-12">Start free, upgrade if you want more</h2>
     <div class="tech-card overflow-x-auto">
       <table class="plans">
         <caption>What each plan includes</caption>
         <thead>
-          <tr><th scope="col">Feature</th><th scope="col">Free</th><th scope="col" class="pro">Pro</th></tr>
+          <tr><th scope="col">Feature</th><th scope="col">Free</th><th scope="col" class="pro">Pro</th><th scope="col">Family</th><th scope="col">AI Premium</th></tr>
         </thead>
         <tbody>
-          <tr><th scope="row">D-pad, touchpad, Home, Back, media keys, power</th><td>Included</td><td>Included</td></tr>
-          <tr><th scope="row">Volume buttons and drag-to-level volume bar</th><td>Included</td><td>Included</td></tr>
-          <tr><th scope="row">Keyboard</th><td>Included</td><td>Included</td></tr>
-          <tr><th scope="row">Voice search</th><td class="no">Not included</td><td>Included</td></tr>
-          <tr><th scope="row">Wake TV</th><td class="no">Not included</td><td>Included, for TVs that stay on the network in standby</td></tr>
-          <tr><th scope="row">Ads</th><td>A banner on the Controls tab</td><td>No ads</td></tr>
+          <tr><th scope="row">Price in India</th><td>Free</td><td>Rs 99 a month or Rs 799 a year</td><td>Rs 199 a month or Rs 1,499 a year</td><td>Rs 249 a month or Rs 1,999 a year</td></tr>
+          <tr><th scope="row">Phone remote: D-pad, touchpad, volume, Home, Back, media keys</th><td>Included</td><td>Included</td><td>Included</td><td>Included</td></tr>
+          <tr><th scope="row">TVs</th><td>Up to 2</td><td>No limit</td><td>No limit</td><td>No limit</td></tr>
+          <tr><th scope="row">Profiles</th><td>1</td><td>Up to 3</td><td>Up to 6</td><td>Up to 6</td></tr>
+          <tr><th scope="row">Typing and voice typing</th><td>10 uses a day</td><td>No limit</td><td>No limit</td><td>No limit</td></tr>
+          <tr><th scope="row">Live voice sessions</th><td>3 a day</td><td>No limit</td><td>No limit</td><td>No limit</td></tr>
+          <tr><th scope="row">Tara on your phone</th><td>Included</td><td>Included</td><td>Included</td><td>Included</td></tr>
+          <tr><th scope="row">Cloud booster (Google Gemini)</th><td class="no">Not included</td><td>Up to 100 requests a month</td><td>Up to 100 requests a month</td><td>Not needed; see smart requests</td></tr>
+          <tr><th scope="row">Smart requests (AI Premium)</th><td class="no">Not included</td><td class="no">Not included</td><td class="no">Not included</td><td>Up to 1,500 a month (fair use)</td></tr>
+          <tr><th scope="row">Routines and one command to all TVs</th><td class="no">Not included</td><td>Included</td><td>Included</td><td>Included</td></tr>
+          <tr><th scope="row">RemoteBeast Kids devices</th><td class="no">Not included</td><td class="no">Not included</td><td>Up to 6</td><td>Up to 6</td></tr>
+          <tr><th scope="row">Ads</th><td>Banner ads</td><td>No ads</td><td>No ads</td><td>No ads</td></tr>
         </tbody>
       </table>
     </div>
-    <p class="mt-4 text-sm text-slate-400">Pro is an optional upgrade, bought through Google Play. The price is shown in Google Play before you buy.</p>
+    <p class="mt-4 text-sm text-slate-400">Prices above are for India, in rupees. In other countries Google Play shows the local price before you buy. Yearly plans start with a 7-day free trial; cancel during the trial and you are not charged. Family and AI Premium include everything in Pro. AI Premium is for one person, with no family sharing, and its trial includes up to 200 smart requests. Smart requests are for harder questions and several steps in one go, with fair use; commands Tara understands on your phone never count.</p>
+    <p class="mt-3 text-sm text-slate-400">Subscriptions renew automatically until you cancel in Google Play. Wake TV works on every plan, only on TVs that keep their network on in standby.</p>
   </div>
 </section>
 
@@ -531,19 +563,27 @@ const LIVE = true;
     <ul class="grid md:grid-cols-2 gap-6">
       <li class="tech-card hoverable p-6">
         <h3 class="text-lg font-bold text-slate-100">Straight to your TV</h3>
-        <p class="text-sm text-slate-400 mt-3 leading-relaxed">Button presses, typing and volume go directly from your phone to your TV over your home Wi-Fi, encrypted. There is no RemoteBeast server in between.</p>
+        <p class="text-sm text-slate-400 mt-3 leading-relaxed">Button presses, typing and volume go directly from your phone to your TV over your home Wi-Fi, encrypted. There is no RemoteBeast server in between for TV commands.</p>
       </li>
       <li class="tech-card hoverable p-6">
         <h3 class="text-lg font-bold text-slate-100">Nothing is sent until you accept</h3>
         <p class="text-sm text-slate-400 mt-3 leading-relaxed">On first launch the app asks whether you accept analytics and crash reports. If you decline, the app works the same way. You can change your mind in Settings.</p>
       </li>
       <li class="tech-card hoverable p-6">
-        <h3 class="text-lg font-bold text-slate-100">Your voice goes only to your TV</h3>
-        <p class="text-sm text-slate-400 mt-3 leading-relaxed">Voice search streams the microphone to your paired TV while you hold the button. RemoteBeast does not record or keep it.</p>
+        <h3 class="text-lg font-bold text-slate-100">Voice is not recorded</h3>
+        <p class="text-sm text-slate-400 mt-3 leading-relaxed">Tara uses your phone's speech recognition service. RemoteBeast does not record or store your voice. Android shows a notification while Live is listening.</p>
+      </li>
+      <li class="tech-card hoverable p-6">
+        <h3 class="text-lg font-bold text-slate-100">When requests leave your phone</h3>
+        <p class="text-sm text-slate-400 mt-3 leading-relaxed">On Pro and Family, the cloud booster sends requests Tara cannot work out on the phone from the phone to Google's Gemini service through Firebase. With AI Premium, after you accept a one-time consent screen, your request text (never audio) goes through our own server to Google's Gemini service. For AI Premium we keep request counts, not what you said. You can switch AI off any time in Settings. Answers can be wrong.</p>
+      </li>
+      <li class="tech-card hoverable p-6">
+        <h3 class="text-lg font-bold text-slate-100">Aged 18 and over</h3>
+        <p class="text-sm text-slate-400 mt-3 leading-relaxed">RemoteBeast is for people aged 18 and over. The Kids link works with the separate RemoteBeast Kids app, which is coming soon and has its own privacy policy. The two devices talk to each other over your local Wi-Fi only.</p>
       </li>
       <li class="tech-card hoverable p-6">
         <h3 class="text-lg font-bold text-slate-100">No account needed</h3>
-        <p class="text-sm text-slate-400 mt-3 leading-relaxed">There is nothing to sign up for. Your paired TVs are saved on your phone only. The free version shows ads from Google AdMob; Pro removes them.</p>
+        <p class="text-sm text-slate-400 mt-3 leading-relaxed">There is nothing to sign up for. Your paired TVs are saved on your phone only. Backup to your own Google Drive is optional. The Free plan shows banner ads from Google AdMob; paid plans remove them.</p>
       </li>
     </ul>
     <p class="mt-8 flex flex-wrap gap-4 mono text-sm">
@@ -569,17 +609,21 @@ const LIVE = true;
     </details>
     <details class="tech-card">
       <summary>Can it turn my TV on?</summary>
-      <p>With Pro, Wake TV switches the TV on when the TV stays connected to the network in standby. Some TVs turn their Wi-Fi off in deeper standby after a while; those can only be turned on with their own remote. On many TVs, a setting such as "Network standby" or an energy mode that keeps network features on helps.</p>
+      <p>Wake TV switches the TV on only when the TV stays connected to the network in standby. Some TVs turn their Wi-Fi off in deeper standby after a while; those can only be turned on with their own remote. On many TVs, a setting such as "Network standby" or an energy mode that keeps network features on helps.</p>
     </details>
     <details class="tech-card">
       <summary>Does it work away from home?</summary>
       <p>No. RemoteBeast talks to your TV over your home Wi-Fi, so your phone needs to be on the same network as the TV.</p>
     </details>
     <details class="tech-card">
-      <summary>How do I cancel Pro?</summary>
-      <p>Open Google Play and go to Payments and subscriptions to manage or cancel. A subscription renews automatically unless you cancel at least 24 hours before the end of the current period. Refunds follow Google Play's refund policy.</p>
+      <summary>How do I cancel a paid plan?</summary>
+      <p>Open Google Play and go to Payments and subscriptions to manage or cancel. A subscription renews automatically until you cancel. If you cancel during a free trial you are not charged. Refunds follow Google Play's refund policy.</p>
     </details>
-    <p class="mt-8 text-sm text-slate-500">RemoteBeast is made by Dhamo Labs. It is not made, endorsed or sponsored by Google. Google TV and Android TV are trademarks of Google LLC.</p>
+    <details class="tech-card">
+      <summary>Is Tara always right?</summary>
+      <p>No. Answers can be wrong, so check what happened on the TV. Use Report this answer on any answer that was wrong.</p>
+    </details>
+    <p class="mt-8 text-sm text-slate-500">RemoteBeast is an independent app by Dhamo Labs. It is not made, endorsed or sponsored by Google. Android TV and Google TV are trademarks of Google LLC.</p>
   </div>
 </section>
 
