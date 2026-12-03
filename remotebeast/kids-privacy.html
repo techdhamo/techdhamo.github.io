@@ -1,0 +1,541 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>RemoteBeast Kids Privacy Policy</title>
+  <meta name="description" content="This policy explains what the RemoteBeast Kids app (&quot;we&quot;, &quot;us&quot;), published by Dhamo Labs, handles on your device and what leaves it." />
+  <meta name="author" content="Dhamo Labs" />
+  <meta name="theme-color" content="#0f172a" />
+  <meta name="color-scheme" content="dark" />
+  <meta property="og:title" content="RemoteBeast Kids Privacy Policy" />
+  <meta property="og:description" content="This policy explains what the RemoteBeast Kids app (&quot;we&quot;, &quot;us&quot;), published by Dhamo Labs, handles on your device and what leaves it." />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="RemoteBeast" />
+  <meta property="og:url" content="https://dhamo.in/remotebeast/privacy.html" />
+  <meta property="og:image" content="https://dhamo.in/remotebeast/assets/icon-256.png" />
+  <meta property="og:image:alt" content="RemoteBeast app icon: a remote with signal waves on a purple circle" />
+  <link rel="canonical" href="https://dhamo.in/remotebeast/privacy.html" />
+
+  <link rel="apple-touch-icon" sizes="180x180" href="/favicon/apple-touch-icon.png" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon/favicon-16x16.png" />
+  <link rel="manifest" href="/favicon/site.webmanifest" />
+  <link rel="shortcut icon" href="/favicon/favicon.ico" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@0.469.0/dist/umd/lucide.min.js"></script>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap"
+    rel="stylesheet">
+
+  <style>
+    html {
+      scroll-behavior: smooth;
+      background-color: #0f172a;
+    }
+
+    body {
+      font-family: 'Inter', system-ui, sans-serif;
+      background-color: #0f172a;
+      /* Slate 900 */
+      color: #cbd5e1;
+      /* Slate 300 */
+      line-height: 1.6;
+    }
+
+    .mono {
+      font-family: 'JetBrains Mono', ui-monospace, monospace;
+    }
+
+    /* Fallbacks so the page stays readable if the CDN is blocked */
+    a {
+      color: #22d3ee;
+    }
+
+    h1,
+    h2,
+    h3 {
+      color: #f1f5f9;
+      line-height: 1.2;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+    }
+
+    table {
+      border-collapse: collapse;
+    }
+
+    /* Subtle Code Grid Background */
+    .bg-grid {
+      background-size: 40px 40px;
+      background-image:
+        linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+      position: relative;
+    }
+
+    /* Tech Cards */
+    .tech-card {
+      background: rgba(30, 41, 59, 0.7);
+      backdrop-filter: blur(8px);
+      border: 1px solid rgba(51, 65, 85, 0.8);
+      border-radius: 12px;
+      transition: all 0.2s ease-in-out;
+    }
+
+    .tech-card.hoverable:hover {
+      border-color: rgba(34, 211, 238, 0.4);
+      box-shadow: 0 0 15px rgba(34, 211, 238, 0.1);
+      transform: translateY(-2px);
+    }
+
+    /* Code Chips */
+    .tech-chip {
+      background: rgba(15, 23, 42, 0.8);
+      color: #22d3ee;
+      border: 1px solid rgba(34, 211, 238, 0.2);
+      border-radius: 6px;
+      font-weight: 500;
+    }
+
+    /* Buttons */
+    .tech-btn-filled {
+      background: #0ea5e9;
+      color: #ffffff;
+      border-radius: 6px;
+      transition: all 0.2s;
+      font-weight: 600;
+      text-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+    }
+
+    .tech-btn-filled:hover {
+      background: #0284c7;
+      box-shadow: 0 0 10px rgba(14, 165, 233, 0.4);
+    }
+
+    .tech-btn-filled[aria-disabled="true"] {
+      background: #1e293b;
+      color: #cbd5e1;
+      border: 1px solid #475569;
+      text-shadow: none;
+      cursor: not-allowed;
+      box-shadow: none;
+    }
+
+    .tech-btn-outlined {
+      background: rgba(30, 41, 59, 0.5);
+      color: #e2e8f0;
+      border: 1px solid #475569;
+      border-radius: 6px;
+      font-weight: 500;
+      transition: all 0.2s;
+    }
+
+    .tech-btn-outlined:hover {
+      background: rgba(51, 65, 85, 0.8);
+      border-color: #94a3b8;
+      color: #ffffff;
+    }
+
+    .divider {
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(51, 65, 85, 1), transparent);
+    }
+
+    a.nav-link {
+      color: #94a3b8;
+      font-weight: 500;
+    }
+
+    a.nav-link:hover,
+    a.nav-link[aria-current="page"] {
+      color: #22d3ee;
+    }
+
+    /* Glowing text accent */
+    .text-glow {
+      text-shadow: 0 0 10px rgba(34, 211, 238, 0.5);
+    }
+
+    /* Accessibility */
+    .skip {
+      position: absolute;
+      left: -9999px;
+      top: 0;
+      z-index: 100;
+      background: #0ea5e9;
+      color: #ffffff;
+      padding: 0.6rem 1rem;
+      border-radius: 6px;
+    }
+
+    .skip:focus {
+      left: 8px;
+      top: 8px;
+    }
+
+    :focus-visible {
+      outline: 3px solid #22d3ee;
+      outline-offset: 3px;
+      border-radius: 6px;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      *,
+      *::before,
+      *::after {
+        transition: none !important;
+        animation: none !important;
+      }
+
+      .tech-card.hoverable:hover {
+        transform: none;
+      }
+    }
+
+    /* Product page */
+    .phone {
+      background: #050507;
+      border: 2px solid #334155;
+      border-radius: 30px;
+      padding: 9px;
+    }
+
+    .phone img {
+      width: 100%;
+      height: auto;
+      background: #0f172a;
+      border-radius: 22px;
+      display: block;
+    }
+
+    .shots {
+      display: flex;
+      align-items: flex-start;
+      gap: 22px;
+      overflow-x: auto;
+      padding: 8px 4px 24px;
+      scroll-snap-type: x mandatory;
+    }
+
+    .shots figure {
+      margin: 0;
+      flex: 0 0 220px;
+      scroll-snap-align: center;
+    }
+
+    .shots figcaption {
+      margin-top: 12px;
+      color: #94a3b8;
+      font-size: 0.875rem;
+      text-align: center;
+    }
+
+    @media (min-width: 1000px) {
+      .shots {
+        justify-content: center;
+        overflow: visible;
+      }
+
+      .shots figure {
+        flex: 1 1 0;
+        max-width: 230px;
+      }
+    }
+
+    .plans {
+      width: 100%;
+      font-size: 0.9375rem;
+    }
+
+    .plans caption {
+      text-align: left;
+      padding: 16px 20px;
+      color: #94a3b8;
+      font-size: 0.875rem;
+    }
+
+    .plans th,
+    .plans td {
+      text-align: left;
+      padding: 14px 20px;
+      border-top: 1px solid rgba(51, 65, 85, 0.8);
+      vertical-align: top;
+    }
+
+    .plans thead th {
+      background: rgba(15, 23, 42, 0.6);
+      color: #f1f5f9;
+    }
+
+    .plans thead th.pro {
+      color: #fbbf24;
+    }
+
+    .plans tbody th {
+      font-weight: 600;
+      color: #e2e8f0;
+      width: 34%;
+    }
+
+    .plans td {
+      color: #cbd5e1;
+    }
+
+    .plans td.no {
+      color: #94a3b8;
+    }
+
+    .faq details {
+      margin-bottom: 12px;
+    }
+
+    .faq summary {
+      cursor: pointer;
+      padding: 16px 20px;
+      font-weight: 600;
+      color: #f1f5f9;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .faq summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .faq summary::after {
+      content: "+";
+      color: #22d3ee;
+      font-family: 'JetBrains Mono', ui-monospace, monospace;
+      font-size: 1.25rem;
+      line-height: 1;
+    }
+
+    .faq details[open] summary::after {
+      content: "\2212";
+    }
+
+    .faq details p {
+      padding: 0 20px 18px;
+      margin: 0;
+      color: #94a3b8;
+    }
+
+    /* Legal document typography */
+    .legal {
+      font-size: 0.9375rem;
+      line-height: 1.7;
+      color: #cbd5e1;
+    }
+
+    .legal h1 {
+      font-size: 1.75rem;
+      font-weight: 700;
+      color: #ffffff;
+      letter-spacing: -0.01em;
+      margin: 0;
+    }
+
+    .legal h2 {
+      font-size: 1.125rem;
+      font-weight: 600;
+      color: #ffffff;
+      margin: 2.25rem 0 0.75rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid rgba(51, 65, 85, 0.8);
+    }
+
+    .legal h3 {
+      font-size: 1rem;
+      font-weight: 600;
+      color: #f1f5f9;
+      margin: 1.5rem 0 0.5rem;
+    }
+
+    .legal p {
+      color: #94a3b8;
+      margin: 0 0 1rem;
+    }
+
+    .legal ul,
+    .legal ol {
+      margin: 0 0 1rem;
+      padding-left: 1.5rem;
+      color: #94a3b8;
+    }
+
+    .legal ul {
+      list-style: disc;
+    }
+
+    .legal ol {
+      list-style: decimal;
+    }
+
+    .legal li {
+      margin: 0.5rem 0;
+      padding-left: 0.25rem;
+    }
+
+    .legal li::marker {
+      color: #22d3ee;
+    }
+
+    .legal strong,
+    .legal b {
+      color: #e2e8f0;
+      font-weight: 600;
+    }
+
+    .legal a {
+      color: #22d3ee;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      overflow-wrap: anywhere;
+    }
+
+    .legal a:hover {
+      color: #67e8f9;
+    }
+
+    .legal code {
+      font-family: 'JetBrains Mono', ui-monospace, monospace;
+      font-size: 0.85em;
+      color: #22d3ee;
+      background: rgba(15, 23, 42, 0.8);
+      border: 1px solid rgba(34, 211, 238, 0.2);
+      border-radius: 6px;
+      padding: 0.1em 0.4em;
+      overflow-wrap: anywhere;
+    }
+
+    .legal-meta,
+    .legal-meta p {
+      font-family: 'JetBrains Mono', ui-monospace, monospace;
+      font-size: 0.75rem;
+      color: #22d3ee;
+      margin: 0.25rem 0 0;
+    }
+  </style>
+</head>
+
+<body class="antialiased selection:bg-cyan-900/50 selection:text-cyan-100 bg-grid min-h-screen flex flex-col">
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="fixed inset-x-0 top-0 z-50 bg-[#0f172a]/80 backdrop-blur-md border-b border-slate-800 shadow-sm">
+    <nav class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between" aria-label="Main">
+      <a href="https://dhamo.in" class="flex items-center gap-2 font-bold tracking-tight text-xl text-white">
+        <span class="text-cyan-400 text-glow">Dhamo</span><span class="text-slate-500 font-normal mono">.in</span>
+      </a>
+      <div class="flex gap-3 sm:gap-8 text-xs sm:text-sm mono">
+        <a class="nav-link transition-colors" href="index.html">RemoteBeast</a>
+        <a class="nav-link transition-colors" href="privacy.html" aria-current="page">Privacy</a>
+        <a class="nav-link transition-colors" href="terms.html">Terms</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main" class="flex-grow">
+<div class="max-w-4xl mx-auto px-6 pt-28 pb-20 w-full">
+  <article class="tech-card p-8 sm:p-12">
+    <div class="flex items-center gap-4 border-b border-slate-700/80 pb-6 mb-8">
+      <img src="assets/icon-256.png" alt="RemoteBeast app icon" width="56" height="56" class="w-14 h-14 rounded-xl shadow-md shadow-cyan-950/40" />
+      <div class="legal">
+        <h1>RemoteBeast Kids Privacy Policy</h1>
+        <div class="legal-meta"><p>Last updated: 3 December 2026</p></div>
+      </div>
+    </div>
+    <div class="legal">
+<p>This policy explains what the RemoteBeast Kids app ("we", "us"), published by Dhamo Labs, handles on your device and what leaves it. RemoteBeast Kids is a simple TV remote for children, set up by a parent, for Google TV and Android TV devices on your home Wi-Fi. You can reach us at <a href="mailto:support@dhamo.in">support@dhamo.in</a>.</p>
+
+<h2>1. The short version</h2>
+<ul>
+<li>We do not collect, store or share any personal information from children or parents on any server. We run no server for this app.</li>
+<li>The app has no account, no sign-in, no ads, no analytics, no crash-reporting service, no location access and no microphone access.</li>
+<li>Everything the app remembers stays on the phone it is installed on. The only network traffic is between this phone and your own TV, and, if you choose, between this phone and a parent phone, both on your home Wi-Fi.</li>
+</ul>
+
+<h2>2. What stays on this phone</h2>
+<ul>
+<li><strong>Child profiles:</strong> the name a parent types for each child, the picture chosen, left or right hand and toddler settings, the apps the parent allows, the loudest volume, the daily time limit, bedtime hours and how much time was used today. A parent can use a first name or a nickname; a real name is not needed.</li>
+<li><strong>Parent settings:</strong> the 4 digit parent PIN chosen at setup (kept only as a salted hash, never the digits), sound and motion choices, and whether setup is finished.</li>
+<li><strong>TV pairing:</strong> the name and local network address of the TV you pair, and the security certificates used to pair. They are kept on this phone only.</li>
+<li><strong>Parent link (optional):</strong> the security certificate fingerprint of up to two linked parent phones and a Pro status passed to this app by a linked parent phone or by RemoteBeast on the same phone (see section 4).</li>
+</ul>
+<p>The app does not allow backups of this data to the cloud, and the data is not copied to a new phone.</p>
+
+<h2>3. What goes over your home network</h2>
+<ul>
+<li><strong>Controlling the TV:</strong> button presses, volume changes and the choice of an app go directly from this phone to your TV over your local network, encrypted with TLS. They do not pass through any server of ours.</li>
+<li><strong>Finding the TV and the parent phone:</strong> the app looks for devices on your Wi-Fi with multicast DNS. While the parent link is available, the app announces itself on your Wi-Fi so a parent phone can find it. The announcement carries only a random identifier and whether pairing is open: no device name, child name or other personal information.</li>
+<li><strong>Parent link (optional):</strong> a parent phone running RemoteBeast can link to this app on the same Wi-Fi with a short code shown only in the parent area. Time left, pause, extra time and end session messages travel directly between the two phones, encrypted with TLS, and only after the code is entered. The app does not accept connections from outside your home network and listens only while it is open on the screen.</li>
+</ul>
+<p>The app does not read your Wi-Fi name or network identifiers for any other purpose, and nothing about your network is sent to us.</p>
+
+<h2>4. RemoteBeast Pro check (optional)</h2>
+<p>Some extras (for example more children) are available for people who have RemoteBeast Pro, a separate app. The app can ask RemoteBeast, if it is installed on the same phone, whether Pro is active. This is a question between two apps on the phone and uses no internet connection. A linked parent phone can also tell the app that Pro is active. The answer is a yes or no with an expiry date; no purchase details or personal information are passed. Safety settings (volume limit, daily time limit, bedtime hours, PIN) are never locked. RemoteBeast Kids has no purchases of its own, no purchase button and no link to a store or any other website or app.</p>
+
+<h2>5. Children</h2>
+<p>RemoteBeast Kids is designed for children, and a parent controls every setting. The app does not ask a child for any information, has no chat, social features, links out or advertising, and does not collect personal information from children. The area for parents is protected by a grown-up check and a 4 digit PIN that is required at setup. If a parent forgets the PIN, the only way back in is to delete all data, after a clear warning.</p>
+
+<h2>6. Permissions</h2>
+<p>The app uses network access to talk to your TV and parent phone on your home Wi-Fi, and vibration for button feedback. It does not ask for location, contacts, camera, microphone, photos or your phone number, and it contains no advertising identifier.</p>
+
+<h2 id="delete">7. Deleting your data</h2>
+<ul>
+<li>In the parent area, open <strong>Settings &gt; Delete all data</strong>. This removes every child, setting, the PIN, the paired TV and linked parent phones, and starts setup again.</li>
+<li>You can also clear the app's storage in Android settings or uninstall the app. A parent can disconnect a linked parent phone at any time in <strong>Settings &gt; Pair with RemoteBeast</strong>.</li>
+<li>Because we hold no data about you on any server, there is nothing to delete on our side. For questions, email <a href="mailto:support@dhamo.in">support@dhamo.in</a>.</li>
+</ul>
+
+<h2>8. Security and retention</h2>
+<p>Communication with your TV and with a linked parent phone is encrypted with TLS using certificates created at pairing, and each side only trusts the certificate it paired with. Data on your phone stays until you delete it as described above.</p>
+
+<h2>9. Changes and contact</h2>
+<p>If this policy changes, the date above changes and, if the change affects what is collected, the app tells you. Contact: <a href="mailto:support@dhamo.in">support@dhamo.in</a></p>
+<p>Dhamo Labs</p>
+<p>RemoteBeast Kids is not made, endorsed or sponsored by Google. Google TV and Android TV are trademarks of Google LLC.</p>
+    </div>
+  </article>
+</div>
+
+  </main>
+
+  <footer class="bg-[#0b1120] border-t border-slate-800 py-10 text-sm text-slate-400">
+    <div class="max-w-6xl mx-auto px-6 flex flex-col md:flex-row md:justify-between md:items-center gap-6">
+      <div>
+        <a class="inline-flex items-center gap-3 text-slate-200 font-bold" href="mailto:support@dhamo.in"
+          aria-label="Dhamo Labs, email support"><img src="assets/dhamo-labs-logo.svg" width="48" height="48" alt=""
+            class="w-12 h-12 rounded-lg bg-white p-0.5" />Dhamo Labs</a>
+        <p class="mt-3 mono text-xs">Support: <a href="mailto:support@dhamo.in">support@dhamo.in</a></p>
+        <p class="mt-2 mono text-xs">© <span id="yr">2026</span> Dhamo Labs</p>
+      </div>
+      <nav aria-label="Footer" class="flex flex-wrap gap-x-6 gap-y-2 mono text-xs">
+        <a class="nav-link transition-colors" href="index.html">RemoteBeast</a>
+        <a class="nav-link transition-colors" href="privacy.html">Privacy</a>
+        <a class="nav-link transition-colors" href="terms.html">Terms</a>
+        <a class="nav-link transition-colors inline-flex items-center gap-1.5" href="https://dhamo.in"><i data-lucide="arrow-left" class="w-3.5 h-3.5 text-cyan-400" aria-hidden="true"></i>Back to dhamo.in</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script>
+    // Set current year dynamically
+    document.getElementById('yr').textContent = new Date().getFullYear();
+    // Initialize Lucide icons (skipped when the CDN is blocked)
+    if (window.lucide) { lucide.createIcons(); }
+  </script>
+</body>
+
+</html>
