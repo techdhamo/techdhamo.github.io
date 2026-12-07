@@ -1,14 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://dhamo.in/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://dhamo.in/remotebeast/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://dhamo.in/remotebeast/privacy.html</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://dhamo.in/remotebeast/terms.html</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://dhamo.in/sonicbeast/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://dhamo.in/sonicbeast/privacy.html</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://dhamo.in/sonicbeast/terms.html</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://dhamo.in/remotebeast/kids-privacy.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://dhamo.in/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://dhamo.in/products/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://dhamo.in/projects/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://dhamo.in/catalog/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://dhamo.in/aboutus/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://dhamo.in/legal/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://dhamo.in/projects/DhamoDeals/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://dhamo.in/projects/DhamoDeals/terms.html</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://dhamo.in/projects/DhamoDeals/privacy.html</loc><lastmod>2026-12-07</lastmod></url>
@@ -30,4 +27,11 @@
   <url><loc>https://dhamo.in/projects/DhamoExplains/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://dhamo.in/projects/DhamoExplains/terms.html</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://dhamo.in/projects/DhamoExplains/privacy.html</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://dhamo.in/remotebeast/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://dhamo.in/remotebeast/privacy.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://dhamo.in/remotebeast/terms.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://dhamo.in/sonicbeast/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://dhamo.in/sonicbeast/privacy.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://dhamo.in/sonicbeast/terms.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://dhamo.in/remotebeast/kids-privacy.html</loc><lastmod>2026-12-03</lastmod></url>
 </urlset>

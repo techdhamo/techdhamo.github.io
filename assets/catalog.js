@@ -1,0 +1,3 @@
+(()=>{const b=[...document.querySelectorAll('.chips button')],c=[...document.querySelectorAll('[data-f]')],n=document.querySelector('.empty');
+function go(f){b.forEach(x=>x.setAttribute('aria-pressed',x.dataset.v===f));let k=0;c.forEach(x=>{const s=f==='all'||x.dataset.f.split(' ').includes(f);x.hidden=!s;k+=s});n.style.display=k?'none':'block';history.replaceState(null,'',f==='all'?location.pathname:'#'+f)}
+b.forEach(x=>x.onclick=()=>go(x.dataset.v));const h=location.hash.slice(1);go(b.some(x=>x.dataset.v===h)?h:'all')})();
