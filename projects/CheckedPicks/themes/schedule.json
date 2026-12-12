@@ -1,0 +1,407 @@
+{
+ "timezone": "Asia/Kolkata",
+ "base_theme": "yellow",
+ "note": "Admin can switch any row off (enabled=false) or edit dates. Outside every window the base theme shows. mega-sale and halloween are admin-trigger only.",
+ "schedule": [
+  {
+   "id": "christmas",
+   "theme": "theme-fest-christmas",
+   "start": "2026-12-12",
+   "end": "2026-12-26",
+   "social": "full",
+   "respectful": false,
+   "provisional": false,
+   "enabled": true
+  },
+  {
+   "id": "newyear",
+   "theme": "theme-fest-newyear",
+   "start": "2026-12-27",
+   "end": "2027-01-03",
+   "social": "full",
+   "respectful": false,
+   "provisional": false,
+   "enabled": true
+  },
+  {
+   "id": "sankranti-lohri",
+   "theme": "theme-fest-sankranti-lohri",
+   "start": "2027-01-12",
+   "end": "2027-01-13",
+   "social": "banner",
+   "respectful": false,
+   "provisional": false,
+   "enabled": true
+  },
+  {
+   "id": "pongal",
+   "theme": "theme-fest-pongal",
+   "start": "2027-01-14",
+   "end": "2027-01-17",
+   "social": "full",
+   "respectful": false,
+   "provisional": false,
+   "enabled": true
+  },
+  {
+   "id": "republic-day",
+   "theme": "theme-fest-republic-day",
+   "start": "2027-01-25",
+   "end": "2027-01-26",
+   "social": "banner",
+   "respectful": false,
+   "provisional": false,
+   "enabled": true
+  },
+  {
+   "id": "valentines",
+   "theme": "theme-fest-valentines",
+   "start": "2027-02-07",
+   "end": "2027-02-14",
+   "social": "banner",
+   "respectful": false,
+   "provisional": false,
+   "enabled": true
+  },
+  {
+   "id": "maha-shivaratri",
+   "theme": "theme-fest-maha-shivaratri",
+   "start": "2027-03-06",
+   "end": "2027-03-06",
+   "social": "post",
+   "respectful": true,
+   "provisional": false,
+   "enabled": true
+  },
+  {
+   "id": "womens-day",
+   "theme": "theme-fest-womens-day",
+   "start": "2027-03-07",
+   "end": "2027-03-08",
+   "social": "banner",
+   "respectful": false,
+   "provisional": false,
+   "enabled": true
+  },
+  {
+   "id": "eid",
+   "theme": "theme-fest-eid",
+   "start": "2027-03-09",
+   "end": "2027-03-11",
+   "social": "full",
+   "respectful": false,
+   "provisional": true,
+   "enabled": true
+  },
+  {
+   "id": "holi",
+   "theme": "theme-fest-holi",
+   "start": "2027-03-18",
+   "end": "2027-03-23",
+   "social": "full",
+   "respectful": false,
+   "provisional": false,
+   "enabled": true
+  },
+  {
+   "id": "easter",
+   "theme": "theme-fest-easter",
+   "start": "2027-03-28",
+   "end": "2027-03-28",
+   "social": "post",
+   "respectful": false,
+   "provisional": false,
+   "enabled": true
+  },
+  {
+   "id": "ugadi-gudipadwa",
+   "theme": "theme-fest-ugadi-gudipadwa",
+   "start": "2027-04-06",
+   "end": "2027-04-07",
+   "social": "banner",
+   "respectful": false,
+   "provisional": true,
+   "enabled": true
+  },
+  {
+   "id": "puthandu-vishu-baisakhi",
+   "theme": "theme-fest-puthandu-vishu-baisakhi",
+   "start": "2027-04-13",
+   "end": "2027-04-15",
+   "social": "full",
+   "respectful": false,
+   "provisional": false,
+   "enabled": true
+  },
+  {
+   "id": "earth-day",
+   "theme": "theme-fest-earth-day",
+   "start": "2027-04-22",
+   "end": "2027-04-22",
+   "social": "post",
+   "respectful": false,
+   "provisional": false,
+   "enabled": true
+  },
+  {
+   "id": "labour-day",
+   "theme": "theme-fest-labour-day",
+   "start": "2027-05-01",
+   "end": "2027-05-01",
+   "social": "post",
+   "respectful": false,
+   "provisional": false,
+   "enabled": true
+  },
+  {
+   "id": "akshaya-tritiya",
+   "theme": "theme-fest-akshaya-tritiya",
+   "start": "2027-05-08",
+   "end": "2027-05-08",
+   "social": "banner",
+   "respectful": false,
+   "provisional": true,
+   "enabled": true
+  },
+  {
+   "id": "mothers-day",
+   "theme": "theme-fest-mothers-day",
+   "start": "2027-05-09",
+   "end": "2027-05-09",
+   "social": "banner",
+   "respectful": false,
+   "provisional": false,
+   "enabled": true
+  },
+  {
+   "id": "bakrid",
+   "theme": "theme-fest-bakrid",
+   "start": "2027-05-16",
+   "end": "2027-05-17",
+   "social": "banner",
+   "respectful": false,
+   "provisional": true,
+   "enabled": true
+  },
+  {
+   "id": "muharram",
+   "theme": "theme-fest-muharram",
+   "start": "2027-06-06",
+   "end": "2027-06-06",
+   "social": "post",
+   "respectful": true,
+   "provisional": true,
+   "enabled": true
+  },
+  {
+   "id": "fathers-day",
+   "theme": "theme-fest-fathers-day",
+   "start": "2027-06-19",
+   "end": "2027-06-20",
+   "social": "banner",
+   "respectful": false,
+   "provisional": false,
+   "enabled": true
+  },
+  {
+   "id": "yoga-day",
+   "theme": "theme-fest-yoga-day",
+   "start": "2027-06-21",
+   "end": "2027-06-21",
+   "social": "post",
+   "respectful": false,
+   "provisional": false,
+   "enabled": true
+  },
+  {
+   "id": "friendship-day",
+   "theme": "theme-fest-friendship-day",
+   "start": "2027-07-30",
+   "end": "2027-08-01",
+   "social": "banner",
+   "respectful": false,
+   "provisional": false,
+   "enabled": true
+  },
+  {
+   "id": "independence-day",
+   "theme": "theme-fest-independence-day",
+   "start": "2027-08-14",
+   "end": "2027-08-15",
+   "social": "banner",
+   "respectful": false,
+   "provisional": false,
+   "enabled": true
+  },
+  {
+   "id": "raksha-bandhan",
+   "theme": "theme-fest-raksha-bandhan",
+   "start": "2027-08-16",
+   "end": "2027-08-17",
+   "social": "full",
+   "respectful": false,
+   "provisional": false,
+   "enabled": true
+  },
+  {
+   "id": "janmashtami",
+   "theme": "theme-fest-janmashtami",
+   "start": "2027-08-24",
+   "end": "2027-08-25",
+   "social": "banner",
+   "respectful": false,
+   "provisional": false,
+   "enabled": true
+  },
+  {
+   "id": "ganesh-chaturthi",
+   "theme": "theme-fest-ganesh-chaturthi",
+   "start": "2027-09-03",
+   "end": "2027-09-04",
+   "social": "full",
+   "respectful": false,
+   "provisional": false,
+   "enabled": true
+  },
+  {
+   "id": "teachers-day",
+   "theme": "theme-fest-teachers-day",
+   "start": "2027-09-05",
+   "end": "2027-09-05",
+   "social": "banner",
+   "respectful": false,
+   "provisional": false,
+   "enabled": true
+  },
+  {
+   "id": "onam",
+   "theme": "theme-fest-onam",
+   "start": "2027-09-06",
+   "end": "2027-09-12",
+   "social": "full",
+   "respectful": false,
+   "provisional": false,
+   "enabled": true
+  },
+  {
+   "id": "navratri-durgapuja",
+   "theme": "theme-fest-navratri-durgapuja",
+   "start": "2027-09-30",
+   "end": "2027-10-01",
+   "social": "full",
+   "respectful": false,
+   "provisional": false,
+   "enabled": true
+  },
+  {
+   "id": "gandhi-jayanti",
+   "theme": "theme-fest-gandhi-jayanti",
+   "start": "2027-10-02",
+   "end": "2027-10-02",
+   "social": "post",
+   "respectful": true,
+   "provisional": false,
+   "enabled": true
+  },
+  {
+   "id": "navratri-durgapuja",
+   "theme": "theme-fest-navratri-durgapuja",
+   "start": "2027-10-03",
+   "end": "2027-10-08",
+   "social": "full",
+   "respectful": false,
+   "provisional": false,
+   "enabled": true
+  },
+  {
+   "id": "dussehra",
+   "theme": "theme-fest-dussehra",
+   "start": "2027-10-09",
+   "end": "2027-10-10",
+   "social": "banner",
+   "respectful": false,
+   "provisional": false,
+   "enabled": true
+  },
+  {
+   "id": "diwali",
+   "theme": "theme-fest-diwali",
+   "start": "2027-10-24",
+   "end": "2027-10-30",
+   "social": "full",
+   "respectful": false,
+   "provisional": false,
+   "enabled": true
+  },
+  {
+   "id": "bhai-dooj",
+   "theme": "theme-fest-bhai-dooj",
+   "start": "2027-10-31",
+   "end": "2027-10-31",
+   "social": "banner",
+   "respectful": false,
+   "provisional": false,
+   "enabled": true
+  },
+  {
+   "id": "guru-nanak-jayanti",
+   "theme": "theme-fest-guru-nanak-jayanti",
+   "start": "2027-11-13",
+   "end": "2027-11-13",
+   "social": "post",
+   "respectful": true,
+   "provisional": true,
+   "enabled": true
+  },
+  {
+   "id": "childrens-day",
+   "theme": "theme-fest-childrens-day",
+   "start": "2027-11-14",
+   "end": "2027-11-14",
+   "social": "banner",
+   "respectful": false,
+   "provisional": false,
+   "enabled": true
+  },
+  {
+   "id": "black-friday",
+   "theme": "theme-fest-black-friday",
+   "start": "2027-11-26",
+   "end": "2027-11-29",
+   "social": "banner",
+   "respectful": false,
+   "provisional": false,
+   "enabled": true
+  },
+  {
+   "id": "year-end-sale",
+   "theme": "theme-fest-year-end-sale",
+   "start": "2027-12-01",
+   "end": "2027-12-15",
+   "social": "banner",
+   "respectful": false,
+   "provisional": false,
+   "enabled": true
+  },
+  {
+   "id": "christmas",
+   "theme": "theme-fest-christmas",
+   "start": "2027-12-16",
+   "end": "2027-12-26",
+   "social": "full",
+   "respectful": false,
+   "provisional": false,
+   "enabled": true
+  },
+  {
+   "id": "newyear",
+   "theme": "theme-fest-newyear",
+   "start": "2027-12-27",
+   "end": "2028-01-03",
+   "social": "full",
+   "respectful": false,
+   "provisional": false,
+   "enabled": true
+  }
+ ]
+}
