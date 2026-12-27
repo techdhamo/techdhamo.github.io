@@ -451,7 +451,7 @@
       <img src="/sonicbeast-icon.svg" alt="SonicBeast app icon" width="56" height="56" class="w-14 h-14 rounded-xl shadow-md shadow-cyan-950/40" />
       <div class="legal">
         <h1>SonicBeast Privacy Policy</h1>
-        <div class="legal-meta"><p>Last updated: 15 November 2026</p></div>
+        <div class="legal-meta"><p>Last updated: 28 December 2026</p></div>
       </div>
     </div>
     <div class="legal">
@@ -478,11 +478,11 @@
 <h2>5. Permissions</h2>
 <p>SonicBeast declares the following permissions, including those added by the libraries it uses. Each is used only for the purpose given.</p>
 <ul>
-<li><strong>FOREGROUND_SERVICE</strong>: keeps the volume engine running as a foreground service while you use other apps.</li>
+<li><strong>FOREGROUND_SERVICE</strong>: keeps the volume engine running as a foreground service while you use other apps. If you turn on automatic call volume, it also waits for calls.</li>
 <li><strong>FOREGROUND_SERVICE_SPECIAL_USE</strong>: the foreground service type for this service. SonicBeast applies audio effects to the sound of other apps and plays no media of its own.</li>
 <li><strong>POST_NOTIFICATIONS</strong>: shows the ongoing notification with volume controls (Android 13 and later).</li>
 <li><strong>RECEIVE_BOOT_COMPLETED</strong>: lets the volume engine start again after the phone restarts, if you left it on.</li>
-<li><strong>MODIFY_AUDIO_SETTINGS</strong>: needed to attach the equalizer and dynamics effects to the audio output.</li>
+<li><strong>MODIFY_AUDIO_SETTINGS</strong>: needed to attach the equalizer and dynamics effects to the audio output, and to set the phone's call volume when you turn that on. Calls are never listened to or recorded.</li>
 <li><strong>BLUETOOTH_CONNECT</strong>: detects which Bluetooth headphones or speaker are connected so the right device profile is applied. Bluetooth names and addresses are not sent anywhere (Android 12 and later).</li>
 <li><strong>REQUEST_IGNORE_BATTERY_OPTIMIZATIONS</strong>: lets SonicBeast ask Android, only when you tap "Allow background running" in Settings, to keep the volume engine running when the app is closed. Android shows its own prompt and you can decline. SonicBeast does not read your battery data.</li>
 <li><strong>INTERNET</strong>: lets Firebase send analytics and crash reports after you accept, and lets Google Play Billing reach Google Play.</li>
